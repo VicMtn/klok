@@ -15,7 +15,9 @@ fn main() {
     let mut reader = decoder.read_info().expect("cannot read PNG info");
 
     let mut buf = vec![0u8; reader.output_buffer_size()];
-    let info = reader.next_frame(&mut buf).expect("cannot decode PNG frame");
+    let info = reader
+        .next_frame(&mut buf)
+        .expect("cannot decode PNG frame");
 
     let rgba: Vec<u8> = match info.color_type {
         png::ColorType::Rgba => buf[..info.buffer_size()].to_vec(),

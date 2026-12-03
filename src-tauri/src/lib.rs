@@ -42,8 +42,7 @@ fn tray_menu(
 ) -> Option<Menu<tauri::Wry>> {
     let status_item = MenuItem::with_id(app, "status", status, false, None::<&str>).ok()?;
     let sep1 = PredefinedMenuItem::separator(app).ok()?;
-    let stamp_item =
-        MenuItem::with_id(app, "stamp", next_action, !is_done, None::<&str>).ok()?;
+    let stamp_item = MenuItem::with_id(app, "stamp", next_action, !is_done, None::<&str>).ok()?;
     let sep2 = PredefinedMenuItem::separator(app).ok()?;
     let show_item = MenuItem::with_id(app, "show", "Ouvrir Klok", true, None::<&str>).ok()?;
     let sep3 = PredefinedMenuItem::separator(app).ok()?;
