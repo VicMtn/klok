@@ -2,6 +2,7 @@
 
 > A minimal time tracking app for macOS.
 
+[![CI](https://github.com/VicMtn/klok/actions/workflows/ci.yml/badge.svg)](https://github.com/VicMtn/klok/actions/workflows/ci.yml)
 ![Tauri](https://img.shields.io/badge/Tauri_v2-24C8D8?style=flat&logo=tauri&logoColor=white)
 ![React](https://img.shields.io/badge/React_19-20232A?style=flat&logo=react&logoColor=61DAFB)
 ![TypeScript](https://img.shields.io/badge/TypeScript_5.8-3178C6?style=flat&logo=typescript&logoColor=white)
