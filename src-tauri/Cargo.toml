@@ -1,8 +1,9 @@
 [package]
 name = "klok"
 version = "0.1.0"
-description = "Klok - Time Tracking"
-authors = ["you"]
+description = "A minimal time tracking app for macOS"
+authors = ["VicMtn"]
+repository = "https://github.com/VicMtn/klok"
 edition = "2021"
 
 [lib]
